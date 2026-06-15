@@ -46,10 +46,13 @@ class PracticeAndroidHomePage extends StatelessWidget {
   ];
 
   static const List<String> evidenceNotes = [
-    '不能提交 Web 截图或模拟器截图。',
-    '不能使用手机直接截图代替照片。',
-    '必须用第二部手机拍摄，并拍到手持真机。',
-    '照片需放入 images/android-real-device.jpg，并在 GitHub README 中显示。',
+    '照片必须由第二部手机拍摄，不能用手机自带截屏代替。',
+    '照片需拍到手持 Android 真机，屏幕显示本组 Flutter 应用界面。',
+    '不能提交 Web 截图、Android 模拟器截图或桌面录屏。',
+    '照片中不得包含 token、账号密码、聊天记录等隐私信息。',
+    '照片文件名使用 images/android-real-device.jpg，大小建议 2~5MB。',
+    'README 中用相对路径引用照片，确保在 GitHub 仓库页面能正常显示。',
+    '照片需同步发到小组群，并确认组长已将其加入 README 提交。',
   ];
 
   @override
