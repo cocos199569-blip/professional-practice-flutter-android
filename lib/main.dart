@@ -29,11 +29,11 @@ class PracticeAndroidHomePage extends StatelessWidget {
   static const String deviceProof = '最终证据：用第二部手机拍摄手持 Android 真机运行照片，并加入 GitHub README。';
 
   static const List<TeamMember> members = [
-    TeamMember(role: '组长', name: '张组长', task: '创建原始仓库、维护 main、审核 PR、组织主电脑和主手机完成真机运行'),
-    TeamMember(role: '组员 A', name: '成员 A', task: '修改 projectTitle 和 projectSlogan，体现本组实践主题'),
-    TeamMember(role: '组员 B', name: '成员 B', task: '补充 members 中的小组成员姓名与分工'),
-    TeamMember(role: '组员 C', name: '成员 C', task: '补充 androidTasks 中的真机运行检查任务'),
-    TeamMember(role: '组员 D', name: '成员 D', task: '补充 evidenceNotes 中的拍照和 README 证据说明'),
+    TeamMember(role: '组长', name: '王宝龙', task: '创建原始仓库、维护 main、审核 PR、组织主电脑和主手机完成真机运行'),
+    TeamMember(role: '组员 A', name: '陈薇', task: '修改 projectTitle 和 projectSlogan，体现本组实践主题'),
+    TeamMember(role: '组员 B', name: '肖新宇', task: '补充 members 中的小组成员姓名与分工'),
+    TeamMember(role: '组员 C', name: '崔艳梅', task: '补充 androidTasks 中的真机运行检查任务'),
+    TeamMember(role: '组员 D', name: '王宝龙', task: '补充 evidenceNotes 中的拍照和 README 证据说明'),
   ];
 
   static const List<String> androidTasks = [
